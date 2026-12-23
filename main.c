@@ -24,7 +24,7 @@ int main()
 int get_leg_a()
 {
     int a;
-    printf("Введите длину катета a: ");
+    printf("Введите длину катета a (длину): ");
     scanf("%d", &a);
 
     return a;
@@ -33,7 +33,7 @@ int get_leg_a()
 int get_leg_b()
 {
     int b;
-    printf("Введите длину катета b: ");
+    printf("Введите длину катета b (высоту): ");
     scanf("%d", &b);
 
     return b;
